@@ -1,6 +1,28 @@
 # C# Study
 
-Welcome to the C# Study repository! This repository is dedicated to my C# learning journey. I've structured my learning process by breaking it down into various topics, each of which has its own code examples and corresponding blog posts. Below is a list of topics I will be covering:
+**What it is:** a personal C# / .NET learning repository. It collects small, runnable examples and matching blog posts on C# fundamentals (and a roadmap for deeper .NET topics).
+
+## What's inside
+
+- `csharpStudy/` — a **.NET 8 console project** (`csharpStudy.csproj`, `csharpStudy.sln`, `Program.cs`); `Program.cs` currently prints `Hello, World!`.
+- `csharpStudy/Basics/` — `Variables`, `DataTypes`, `Operators`, `ControlStructures`, `FunctionsMethods`.
+- **Repo:** <https://github.com/linkzy/csharp-study> · **Blog posts:** <https://linkzy.dev>
+
+## How to run
+
+1. Requirements: **.NET SDK 8.0** (or later compatible).
+2. Clone + run:
+
+   ```bash
+   git clone https://github.com/linkzy/csharp-study.git
+   cd csharp-study/csharpStudy
+   dotnet run
+   ```
+
+   Expected output: `Hello, World!`.
+3. Explore the examples in `Basics/` and read the matching blog posts linked in the topic list below.
+
+---
 
 ## Basic Concepts
 1. **Basics of C#:**
